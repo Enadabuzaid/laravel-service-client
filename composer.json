@@ -1,6 +1,13 @@
 {
     "name": "enadstack/laravel-service-client",
     "description": "Base HTTP client for enadstack Lego services: auth headers, tenant, idempotency, retries, error envelope mapping, webhook verification and fakes.",
+    "homepage": "https://enadabuzaid.com",
+    "authors": [
+        {
+            "name": "Enad Abuzaid",
+            "homepage": "https://enadabuzaid.com"
+        }
+    ],
     "type": "library",
     "license": "MIT",
     "require": {
